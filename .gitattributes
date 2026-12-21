@@ -1,0 +1,12 @@
+* text=auto
+
+*.m text eol=lf
+*.md text eol=lf
+*.gitignore text eol=lf
+*.gitattributes text eol=lf
+
+*.slx binary
+*.mdl binary
+*.mlapp binary
+*.xlsx binary
+*.png binary
